@@ -1,7 +1,11 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-   <><h1>Thooriq-Labs</h1><p>BUILD. EXPLORE. INNOVATE.</p></>
+    <main className="mx-auto max-w-3xl px-6 py-32">
+      <p className="font-mono text-sm text-accent">// lab_01</p>
+      <h1 className="mt-4 text-5xl font-semibold tracking-tight">
+        THOORIQ LABS
+      </h1>
+      <p className="mt-4 text-muted">Tempat eksperimen.</p>
+    </main>
   );
 }
