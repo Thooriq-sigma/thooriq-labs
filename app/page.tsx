@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-32">
-      <p className="font-mono text-sm text-accent">// lab_01</p>
+      <p className="font-mono text-sm text-accent">{"// lab_01"}</p>
       <h1 className="mt-4 text-5xl font-semibold tracking-tight">
         THOORIQ LABS
       </h1>
