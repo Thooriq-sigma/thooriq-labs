@@ -12,7 +12,7 @@ export const projects: Project[] = [
   {
     slug: "thooriq-labs",
     title: "THOORIQ LABS",
-    description: "Situs portofolio dan tempat eksperimen ini sendiri.",
+    description: "A portfolio website and an experimental lab.",
     tags: ["Next.js", "TypeScript", "Tailwind"],
     status: "wip",
     href: "https://thooriq-labs.vercel.app",

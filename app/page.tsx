@@ -5,7 +5,7 @@ export default function Home() {
       <h1 className="mt-4 text-5xl font-semibold tracking-tight">
         THOORIQ LABS
       </h1>
-      <p className="mt-4 text-muted">Tempat eksperimen.</p>
+      <p className="mt-4 text-muted">A place for experiments.</p>
     </main>
   );
 }

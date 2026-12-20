@@ -18,14 +18,14 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: { default: "THOORIQ LABS", template: "%s | THOORIQ LABS" },
-  description: "Eksperimen, proyek, dan catatan belajar Thooriq.",
+  description: "Thooriq's experiments, projects, and learning notes.",
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="id" className={`${sans.variable} ${mono.variable}`}>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
       <body className="flex min-h-screen flex-col bg-bg font-sans text-fg antialiased">
   <div
     aria-hidden

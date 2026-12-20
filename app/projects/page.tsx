@@ -10,7 +10,7 @@ export default function ProjectsPage() {
       <p className="font-mono text-sm text-accent">{"// projects"}</p>
 
       {projects.length === 0 ? (
-        <p className="mt-4 text-muted">Belum ada proyek.</p>
+        <p className="mt-4 text-muted">No projects yet.</p>
       ) : (
         <div className="mt-10 grid gap-4 sm:grid-cols-2">
           {projects.map((p) => (
